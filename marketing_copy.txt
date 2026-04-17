@@ -1,0 +1,17 @@
+HOOK: I ran a dev agency for 14 years. The coding was never the problem — getting paid was.
+
+SUBHEADLINE: Built for 3-15 person agencies who float payroll while one client sits on a 45-day invoice.
+
+VALUE_PROP:
+- Chases overdue invoices in your voice, escalating on a schedule you set.
+- Flags which client is about to miss payroll before you do.
+- Every email waits for your approval. Nothing sends without you seeing it.
+
+CTA: Chase my first invoice
+
+SECONDARY_CTA: See a sample chase
+
+OBJECTIONS:
+- "My clients will get offended." → You approve every email before it sends. Your words, your timing, your relationship context — not a generic dunning template.
+- "Xero and QuickBooks already send reminders." → Those fire once and get ignored. This escalates across a sequence, reads replies, and tells you when to stop emailing and pick up the phone.
+- "I don't have time to set up another tool." → Connect Xero or QuickBooks in under two minutes. The first chase drafts itself from invoices you already have open.

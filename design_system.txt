@@ -1,0 +1,45 @@
++-----------------------------------------------------------------------------------------+
+|  TARGET: I Ve Run A Dev Agency For 14 Years The - RECOMMENDED DESIGN SYSTEM             |
++-----------------------------------------------------------------------------------------+
+|                                                                                          |
+|  PATTERN: Marketplace / Directory                                                       |
+|     Conversion:  map hover pins,  card carousel, Search bar is the CTA. Reduce friction to search. Popular searches suggestions.|
+|     CTA: Hero Search Bar + Navbar 'List your item'                                      |
+|     Sections:                                                                           |
+|       1. 1. Hero (Search focused), 2. Categories, 3. Featured Listings, 4. Trust/Safety, 5. CTA (Become a host/seller)|
+|                                                                                          |
+|  STYLE: Motion-Driven                                                                   |
+|     Keywords: Animation-heavy, microinteractions, smooth transitions, scroll effects,   |
+|     parallax, entrance anim, page transitions                                           |
+|     Best For: Portfolio sites, storytelling platforms, interactive experiences,         |
+|     entertainment apps, creative, SaaS                                                  |
+|     Performance: ⚠ Good | Accessibility: ⚠ Prefers-reduced-motion                       |
+|                                                                                          |
+|  COLORS:                                                                                |
+|     Primary:    #1E293B                                                                 |
+|     Secondary:  #334155                                                                 |
+|     CTA:        #22C55E                                                                 |
+|     Background: #0F172A                                                                 |
+|     Text:       #F8FAFC                                                                 |
+|     Notes: Code dark + run green                                                        |
+|                                                                                          |
+|  TYPOGRAPHY: Inter / Inter                                                              |
+|     Mood: Bold + Expressive typography                                                  |
+|                                                                                          |
+|  KEY EFFECTS:                                                                           |
+|     Scroll anim (Intersection Observer), hover (300-400ms), entrance, parallax (3-5     |
+|     layers), page transitions                                                           |
+|                                                                                          |
+|  AVOID (Anti-patterns):                                                                 |
+|     Corporate minimalism + Hidden portfolio                                             |
+|                                                                                          |
+|  PRE-DELIVERY CHECKLIST:                                                                |
+|     [ ] No emojis as icons (use SVG: Heroicons/Lucide)                                  |
+|     [ ] cursor-pointer on all clickable elements                                        |
+|     [ ] Hover states with smooth transitions (150-300ms)                                |
+|     [ ] Light mode: text contrast 4.5:1 minimum                                         |
+|     [ ] Focus states visible for keyboard nav                                           |
+|     [ ] prefers-reduced-motion respected                                                |
+|     [ ] Responsive: 375px, 768px, 1024px, 1440px                                        |
+|                                                                                          |
++-----------------------------------------------------------------------------------------+

@@ -1,0 +1,13 @@
+SCORE: 7/10
+
+TOP 3 FIXES:
+1. **Tell the reader what the product actually is above the fold.** The only description of the product ("a chase sequence that runs for you, in your voice, until the money lands") is hidden in the post-submit state. Move that line into the hero subhead so visitors who don't submit still learn the mechanism.
+2. **Lead the subhead with the promise, not the ICP definition.** Rewrite `app/page.tsx:24-28` to something like: "Stop floating payroll while one client sits on a 45-day invoice. Automated AR chase sequences, in your voice, for 3–15 person agencies." Promise first, qualification second.
+3. **Add one proof point to the demo label.** "Watch it chase a 47-day-overdue invoice" (line 39) is a tour, not a result. Append a concrete outcome (e.g., "…and watch it close in 6 days" or an average-days-to-pay figure) — or remove the number if it's fabricated. Don't ship a random "47" that reads as made-up.
+
+GREEN FLAGS:
+- Specificity is strong throughout: "14 years," "3–15 person," "45-day invoice," "personal cash," "one client." Feels lived-in, not market-research-ic.
+- Headline + grey second line is a believable founder voice, not SaaS-speak. Differentiated from generic "invoicing" tools.
+- CTA copy "Stop floating payroll" is benefit-framed, not "Join waitlist."
+- Qualifier chips double as self-diagnosis + segmentation — smart, and the "tap to unlock" gating filters tire-kickers.
+- Footer line ("A quiet tool for agency owners who chase their own invoices") reinforces positioning consistently.

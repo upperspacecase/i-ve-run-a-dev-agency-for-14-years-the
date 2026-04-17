@@ -1,0 +1,11 @@
+PRINCIPLE 1: Curiosity Gap (#32, Meaning)
+  Why it fits: The founder hook "the coding was never the problem" is a pattern interrupt for agency owners — they will scroll to learn what the real problem was, and that scroll is the behavior that qualifies them for the email ask.
+  How to apply: Do not resolve the loop in the hero. Hero = headline only; subhead names the *category* of the real problem ("It was the money — and the one client quietly holding up payroll") but withholds the specific solution until directly above the signup CTA. The answer to "what was the problem?" is gated behind the email field.
+
+PRINCIPLE 2: Commitment & Consistency (#66, Time)
+  Why it fits: Owner-operators who float payroll and chase their own AR feel isolated and rarely admit it publicly; if you get them to privately acknowledge the pain on the page first, submitting an email becomes consistent with the identity they just claimed and filters out tire-kickers.
+  How to apply: Replace the bare email field with a 3-tap micro-qualifier directly above it — tappable chips: "I've floated payroll on personal cash", "1-3 clients = most of my revenue", "I chase my own invoices". Only after ≥1 chip is selected does the email input unlock. Each tap is a micro-commitment; the email is the consistent next step.
+
+PRINCIPLE 3: Loss Aversion (#65, Time)
+  Why it fits: For this customer the losses are vivid and happening *right now* (hours on AR, personal cash floated, weekend anxiety) — gains framing ("get paid faster") is abstract, loss framing maps to what they already feel this week.
+  How to apply: Write the CTA button and the line immediately above it in loss-stop language, not gain language. Button: "Stop floating payroll" (not "Get early access"). Microcopy above it: "Every week you wait is another payroll cycle on your personal card." Avoid stacking scarcity/countdown on the same surface — it would trip Reactance on a skeptical 14-year-veteran audience.

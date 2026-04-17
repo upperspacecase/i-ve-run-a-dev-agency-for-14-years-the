@@ -1,0 +1,13 @@
+Built and verified. Summary:
+
+**Structure** — Next.js 14 + TypeScript + Tailwind + Remotion. Build passes, server returns 200.
+
+**Landing page (4 sections, nothing more):**
+1. Hero — big editorial headline ("I ran a dev agency for 14 years" / "The coding was never the problem" in muted weight), curiosity-gap subhead, and a signup card with 3 commitment chips that must be tapped to unlock the email field. CTA reads "Stop floating payroll" (loss aversion), microcopy "Every week you wait is another payroll cycle on your personal card."
+2. Remotion `<Player />` (autoPlay, loop, muted, no controls) — 6-second looping 3-scene demo: overdue AR dashboard → AI-drafted chase email typing in-voice with Approve & send → invoice paid, payroll covered.
+3. Logo strip — 6 monochrome text logos (Xero, QuickBooks, Stripe, HoneyBook, Harvest, Bonsai) with one caption line.
+4. Footer — 4 text links.
+
+**Psychology principles applied:** curiosity gap (hero only hints at "the money" category), commitment-consistency (chips unlock email), loss aversion (CTA + microcopy framed as stopping loss, not gaining).
+
+**Signals captured:** chip selections + email persisted to `localStorage` so you can eyeball qualifier overlap on waitlist submits.
